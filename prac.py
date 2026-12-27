@@ -1,4 +1,3 @@
-'''
 class Product:
     def __init__(self, Product_name, Brand, Price):
         self.p = Product_name
@@ -23,8 +22,8 @@ class Product_Data(Product):
         
 e=Product_Data("Laptop", "ASUS",60000,123,"Yavatmal")
 e.Data()
-'''
 
+-------------------------------------------------------------------
 '''
 class Hospital:
     def __init__(self, Hospital_name, P_Name, d_name):
